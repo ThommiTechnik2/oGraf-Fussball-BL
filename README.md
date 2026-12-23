@@ -1,5 +1,7 @@
 # oGraf-Fussball-BL
 
+Im Aufbau. Schon da: Companion-Konfiguration für das Stream Deck XL als Vorlage aus oGraf-Fussball, siehe [Anleitung](companion/LIESMICH.md).
+
 ## 📄 Nutzung & Lizenz / Usage & License
 
 **Deutsch:**
